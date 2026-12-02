@@ -1,34 +1,40 @@
-<img src="./assets/profile-motion.gif" alt="Looping verification animation: David Turner, evidence-led engineering, and a signal moving through source, test, review, and scope around a central claim." width="100%" />
-
 # David Turner
 
-I build and harden AI-assisted software focused on reliability, evidence, and clear failure handling. My work spans Python tools, TypeScript applications, and agent workflows.
+## Applied AI Systems & Software Reliability
 
-[Portfolio](https://ai-project-portfolio-portfolio-hub.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/david-turner-6052491a2) · [Email](mailto:davidelsey9513@gmail.com)
+I build agent tooling and reviewable workflows, investigate software failures, and turn fixes into testable changes. My work spans Python tools, TypeScript applications, and cross-platform release engineering.
 
-## Selected open-source contributions
+[Portfolio](https://ai-project-portfolio-portfolio-hub.vercel.app/) � [R�sum� and contact](https://ai-project-portfolio-portfolio-hub.vercel.app/#contact) � [LinkedIn](https://www.linkedin.com/in/david-turner-6052491a2) � [Email](mailto:davidelsey9513@gmail.com)
 
-Authored changes merged into external projects:
+## Selected upstream contributions
 
-- **[OpenClaw #187880](https://github.com/openclaw/openclaw/pull/187880):** fixed a Workboard scheduling rule that could leave ready work waiting when completed cards retained stale executions.
-- **[Rosetta #320](https://github.com/griddynamics/rosetta/pull/320):** improved the performance of a destructive Git command detector while preserving its existing matching behavior.
-- **[Super Productivity #11273](https://github.com/super-productivity/super-productivity/pull/11273):** fixed custom weekday handling in the local REST API for recurring tasks.
+- **[LanceDB #4961](https://github.com/lancedb/lancedb/pull/4961)** - added native wheels for free-threaded CPython 3.15 while preserving the regular stable-ABI build. The hosted dry run passed build, ABI, and metadata checks on Linux x86-64 and ARM64, macOS ARM64, and Windows x64. [Hosted dry run](https://github.com/lancedb/lancedb/actions/runs/45604732052) � [December 1 beta release credit](https://github.com/lancedb/lancedb/releases/tag/v0.43.0-beta.0)
+- **[OpenClaw #187880](https://github.com/openclaw/openclaw/pull/187880)** - fixed Workboard dispatch when completed cards retained executions that incorrectly held owner slots. A maintainer independently reproduced and verified the fix before merging. [Maintainer's integration comparison](https://github.com/openclaw/openclaw/pull/187880#issuecomment-6508868833)
+- **[Grid Dynamics Rosetta #320](https://github.com/griddynamics/rosetta/pull/320)** - removed repeated scanning from a Git command guard and added regression cases requested during upstream review.
+- **[Super Productivity #11273](https://github.com/super-productivity/super-productivity/pull/11273)** - corrected recurring tasks created through the local REST API with partial custom weekdays.
 
-[Source-linked contribution record](writing/external-validation-upstream-review.md) · [Engineering case studies](writing/engineering-proof-cases.md)
+[Source-linked contribution record](writing/external-validation-upstream-review.md)
 
-## Projects to explore
+## Featured projects
 
-- **[Trajectory Fidelity Bridge](https://github.com/atomicdjt/trajectory-fidelity-bridge)** — converts supported coding-agent transcripts to a portable trajectory format and reports known information loss. [Package](https://pypi.org/project/atomicdjt-trajectory-fidelity-bridge/) · [Compatibility](https://github.com/atomicdjt/trajectory-fidelity-bridge/blob/main/docs/COMPATIBILITY.md)
-- **[Validation Ledger](https://github.com/atomicdjt/validation-ledger)** — a browser-local workspace for connecting product claims, evidence, counterevidence, and decisions. [Demo](https://validation-ledger.vercel.app/) · [Reviewer guide](https://github.com/atomicdjt/validation-ledger/blob/main/docs/REVIEWER_QUICKSTART.md)
-- **[WeaveStudio](https://github.com/atomicdjt/weavestudio)** — a local-first visual canvas for building and reviewing workflows and deliverables. Public source is available for evaluation under a proprietary license. [Demo](https://weavestudio-nine.vercel.app/) · [Reviewer guide](https://github.com/atomicdjt/weavestudio/blob/main/docs/REVIEWER_QUICKSTART.md)
-- **[CrewAI Stripe Recovery Fixture](https://github.com/atomicdjt/crewai-stripe-recovery-fixture)** — local, simulated tests of recovery after ambiguous provider responses; not a live Stripe integration or an exactly-once guarantee.
+| Project | What you can inspect |
+| --- | --- |
+| [Trajectory Fidelity Bridge](https://github.com/atomicdjt/trajectory-fidelity-bridge) | Python CLI for mapping supported coding-agent transcripts to ATIF and reporting conversion loss. [PyPI package](https://pypi.org/project/atomicdjt-trajectory-fidelity-bridge/) |
+| [Validation Ledger](https://github.com/atomicdjt/validation-ledger) | A browser-local workspace connecting sources, claims, counterevidence, and decisions. [Live demo](https://validation-ledger.vercel.app/) |
+| [WeaveStudio](https://github.com/atomicdjt/weavestudio) | A local-first visual canvas with review checkpoints and portable deliverables. Source is available under a proprietary license. [Live demo](https://weavestudio-nine.vercel.app/) |
+| [CrewAI Stripe Recovery Fixture](https://github.com/atomicdjt/crewai-stripe-recovery-fixture) | Deterministic Python/SQLite tests for retries and uncertain provider responses using a local provider double. |
+| [BuildWorld AI](https://github.com/atomicdjt/buildworld-ai) | A deterministic graph simulation lab with model version, seed, and inputs recorded for reproduction. [Live lab](https://buildworld-ai-v01-improvements.vercel.app/) |
 
-<img src="./assets/systems-landscape-readable.svg" alt="Four project rows covering agent interoperability, evidence review, local-first workflows, and scientific systems" width="100%" />
+## Engineering case studies
 
-## How I work
+- [LanceDB - Cross-platform wheel releases and ABI validation](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#lancedb)
+- [OpenClaw - Recovering scheduler capacity](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#openclaw)
+- [Trajectory Fidelity Bridge - Preserving coding-agent history](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#trajectory-fidelity-bridge)
+- [Validation Ledger - Tracing decisions to evidence](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#validation-ledger)
+- [CrewAI Stripe Recovery Fixture - Retrying safely after an ambiguous response](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#crewai-stripe-recovery-fixture)
 
-AI tools assist with research, coding, tests, and drafting. I direct requirements and verification, review changes, and take responsibility for published work.
+## Working with me
 
-[Technical writing](writing/) · [ResearchOps Community article](https://medium.com/researchops-community/when-research-evidence-stops-surviving-product-decisions-183579089904?postPublishedType=approve-in-publication) · [Previous profile and additional evidence](PROFILE-2026-11-05.md) (historical snapshot; statuses may have changed)
+Open to remote employment, technical contracts, and collaboration in applied AI, software reliability, and workflow implementation. I use AI tools for research, coding, tests, and drafting. I direct requirements and verification and take responsibility for published work.
 
-<img src="./assets/profile-footer-readable.svg" alt="Evidence first. Claims fit the proof." width="100%" />
+[Technical writing](writing/) � [ResearchOps Community article](https://medium.com/researchops-community/when-research-evidence-stops-surviving-product-decisions-183579089904) � [November 5 profile archive](PROFILE-2026-11-05.md)
