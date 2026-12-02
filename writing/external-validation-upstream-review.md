@@ -1,6 +1,8 @@
 # External Validation: What Upstream Review Actually Established
 
-**Current verified count as of November 5, 2026: 16 authored pull requests merged in four external repositories** — ten Rosetta, three Super Productivity, one OpenClaw, and two OpenWorldRPGUnreal. [Super Productivity #11273](https://github.com/super-productivity/super-productivity/pull/11273) is the November 5 addition. The dated November 4 table below remains a historical 15-PR snapshot; the added PR and current count are recorded here without rewriting that snapshot. This count includes only PRs authored by `atomicdjt` with GitHub's merged state and excludes self-owned repositories, open or closed-unmerged submissions, and comments on pull requests authored by others.
+**December 2, 2026 update.** [LanceDB #4961](https://github.com/lancedb/lancedb/pull/4961) was authored by `atomicdjt` and merged November 30. The [hosted release-wheel dry run](https://github.com/lancedb/lancedb/actions/runs/45604732052) succeeded, and the PR records passing build and ABI/metadata checks for Linux x86-64, Linux ARM64, macOS ARM64, and Windows x64. The dry run skipped publication and artifact upload. The [December 1 beta release notes](https://github.com/lancedb/lancedb/releases/tag/v0.43.0-beta.0) separately credit the contribution. The historical counts below retain their original review dates.
+
+**Verified count as of November 5, 2026: 16 authored pull requests merged in four external repositories** - ten Rosetta, three Super Productivity, one OpenClaw, and two OpenWorldRPGUnreal. [Super Productivity #11273](https://github.com/super-productivity/super-productivity/pull/11273) is the November 5 addition. The dated November 4 table below remains a historical 15-PR snapshot; the added PR and current count are recorded here without rewriting that snapshot. This count includes only PRs authored by `atomicdjt` with GitHub's merged state and excludes self-owned repositories, open or closed-unmerged submissions, and comments on pull requests authored by others.
 
 Self-directed projects show what I can build. Upstream review shows what happens when somebody else controls acceptance.
 
@@ -72,7 +74,7 @@ Rosetta #338 added a configurable deadline to command evaluation. The accepted i
 
 Super-productivity #10126 removed the periodic effect that re-scrolled the schedule day panel as the current-time row advanced. It retained the initial scroll and current-time display. This is a small, accepted usability repair; its merge does not imply the independent differential-verification evidence recorded for Rosetta #320.
 
-## Case 3: OpenClaw #187880 — a completed card must not consume live worker capacity
+## Case 3: OpenClaw #187880 - a completed card must not consume live worker capacity
 
 A Workboard card marked `done` could retain an execution marked `running` from its history. The owner-slot occupancy predicate then counted that completed card as active, preventing a ready card belonging to the same owner on another board from dispatching. [PR #187880](https://github.com/openclaw/openclaw/pull/187880), authored by `atomicdjt`, changes the predicate so completed cards do not consume live owner capacity while nonterminal running work still does.
 
