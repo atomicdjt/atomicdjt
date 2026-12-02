@@ -1,14 +1,16 @@
+<img src="./assets/profile-motion.gif" alt="Looping verification animation: David Turner, evidence-led engineering, and a signal moving through source, test, review, and scope around a central claim." width="100%" />
+
 # David Turner
 
 ## Applied AI Systems & Software Reliability
 
 I build agent tooling and reviewable workflows, investigate software failures, and turn fixes into testable changes. My work spans Python tools, TypeScript applications, and cross-platform release engineering.
 
-[Portfolio](https://ai-project-portfolio-portfolio-hub.vercel.app/) � [R�sum� and contact](https://ai-project-portfolio-portfolio-hub.vercel.app/#contact) � [LinkedIn](https://www.linkedin.com/in/david-turner-6052491a2) � [Email](mailto:davidelsey9513@gmail.com)
+[Portfolio](https://ai-project-portfolio-portfolio-hub.vercel.app/) | [Resume and contact](https://ai-project-portfolio-portfolio-hub.vercel.app/#contact) | [LinkedIn](https://www.linkedin.com/in/david-turner-6052491a2) | [Email](mailto:davidelsey9513@gmail.com)
 
 ## Selected upstream contributions
 
-- **[LanceDB #4961](https://github.com/lancedb/lancedb/pull/4961)** - added native wheels for free-threaded CPython 3.15 while preserving the regular stable-ABI build. The hosted dry run passed build, ABI, and metadata checks on Linux x86-64 and ARM64, macOS ARM64, and Windows x64. [Hosted dry run](https://github.com/lancedb/lancedb/actions/runs/45604732052) � [December 1 beta release credit](https://github.com/lancedb/lancedb/releases/tag/v0.43.0-beta.0)
+- **[LanceDB #4961](https://github.com/lancedb/lancedb/pull/4961)** - added native wheels for free-threaded CPython 3.15 while preserving the regular stable-ABI build. The hosted dry run passed build, ABI, and metadata checks on Linux x86-64 and ARM64, macOS ARM64, and Windows x64. [Hosted dry run](https://github.com/lancedb/lancedb/actions/runs/45604732052) | [December 1 beta release credit](https://github.com/lancedb/lancedb/releases/tag/v0.43.0-beta.0)
 - **[OpenClaw #187880](https://github.com/openclaw/openclaw/pull/187880)** - fixed Workboard dispatch when completed cards retained executions that incorrectly held owner slots. A maintainer independently reproduced and verified the fix before merging. [Maintainer's integration comparison](https://github.com/openclaw/openclaw/pull/187880#issuecomment-6508868833)
 - **[Grid Dynamics Rosetta #320](https://github.com/griddynamics/rosetta/pull/320)** - removed repeated scanning from a Git command guard and added regression cases requested during upstream review.
 - **[Super Productivity #11273](https://github.com/super-productivity/super-productivity/pull/11273)** - corrected recurring tasks created through the local REST API with partial custom weekdays.
@@ -25,6 +27,8 @@ I build agent tooling and reviewable workflows, investigate software failures, a
 | [CrewAI Stripe Recovery Fixture](https://github.com/atomicdjt/crewai-stripe-recovery-fixture) | Deterministic Python/SQLite tests for retries and uncertain provider responses using a local provider double. |
 | [BuildWorld AI](https://github.com/atomicdjt/buildworld-ai) | A deterministic graph simulation lab with model version, seed, and inputs recorded for reproduction. [Live lab](https://buildworld-ai-v01-improvements.vercel.app/) |
 
+<img src="./assets/systems-landscape-readable.svg" alt="Four project rows covering agent interoperability, evidence review, local-first workflows, and scientific systems" width="100%" />
+
 ## Engineering case studies
 
 - [LanceDB - Cross-platform wheel releases and ABI validation](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#lancedb)
@@ -37,4 +41,10 @@ I build agent tooling and reviewable workflows, investigate software failures, a
 
 Open to remote employment, technical contracts, and collaboration in applied AI, software reliability, and workflow implementation. I use AI tools for research, coding, tests, and drafting. I direct requirements and verification and take responsibility for published work.
 
-[Technical writing](writing/) � [ResearchOps Community article](https://medium.com/researchops-community/when-research-evidence-stops-surviving-product-decisions-183579089904) � [November 5 profile archive](PROFILE-2026-11-05.md)
+[Technical writing](writing/) | [ResearchOps Community article](https://medium.com/researchops-community/when-research-evidence-stops-surviving-product-decisions-183579089904) | [November 5 profile archive](PROFILE-2026-11-05.md)
+
+<div align="center">
+
+<img src="./assets/profile-footer-readable.svg" alt="Evidence first. Claims fit the proof." width="100%" />
+
+</div>
