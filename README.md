@@ -1,3 +1,5 @@
+<img src="./assets/profile-motion.gif" alt="Looping verification animation: David Turner, evidence-led engineering, and a signal moving through source, test, review, and scope around a central claim." width="100%" />
+
 # David Turner
 
 ## Applied AI Systems & Software Reliability
