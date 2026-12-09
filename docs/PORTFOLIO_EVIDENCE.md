@@ -1,7 +1,7 @@
 # Portfolio Evidence Dossier
 
 **Owner:** David Turner  
-**Positioning:** Applied AI Workflow & Technical Operations Specialist  
+**Positioning:** Applied AI Systems & Software Reliability
 **Purpose:** Help recruiters, hiring managers, collaborators, and buyers distinguish demonstrated evidence from aspiration or unsupported claims.
 
 ## Evaluation principle

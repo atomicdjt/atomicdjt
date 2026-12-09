@@ -1,5 +1,3 @@
-<img src="./assets/profile-motion.gif" alt="Looping verification animation: David Turner, evidence-led engineering, and a signal moving through source, test, review, and scope around a central claim." width="100%" />
-
 # David Turner
 
 ## Applied AI Systems & Software Reliability
@@ -10,12 +8,16 @@ I build agent tooling and reviewable workflows, investigate software failures, a
 
 ## Selected upstream contributions
 
-- **[LanceDB #4961](https://github.com/lancedb/lancedb/pull/4961)** - added native wheels for free-threaded CPython 3.15 while preserving the regular stable-ABI build. The hosted dry run passed build, ABI, and metadata checks on Linux x86-64 and ARM64, macOS ARM64, and Windows x64. [Hosted dry run](https://github.com/lancedb/lancedb/actions/runs/45604732052) | [December 1 beta release credit](https://github.com/lancedb/lancedb/releases/tag/v0.43.0-beta.0)
-- **[OpenClaw #187880](https://github.com/openclaw/openclaw/pull/187880)** - fixed Workboard dispatch when completed cards retained executions that incorrectly held owner slots. A maintainer independently reproduced and verified the fix before merging. [Maintainer's integration comparison](https://github.com/openclaw/openclaw/pull/187880#issuecomment-6508868833)
-- **[Grid Dynamics Rosetta #320](https://github.com/griddynamics/rosetta/pull/320)** - removed repeated scanning from a Git command guard and added regression cases requested during upstream review.
-- **[Super Productivity #11273](https://github.com/super-productivity/super-productivity/pull/11273)** - corrected recurring tasks created through the local REST API with partial custom weekdays.
+<!-- evidence:start -->
+- **[LanceDB PR #4961](https://github.com/lancedb/lancedb/pull/4961)** — Added wheels for free-threaded CPython 3.15 alongside the standard stable-ABI build. A hosted dry run passed build, ABI, and metadata checks on four platform targets. The run skipped artifact upload and publication. The beta release notes separately credit the change. [Hosted wheel dry run](https://github.com/lancedb/lancedb/actions/runs/45604732052). [Beta release notes](https://github.com/lancedb/lancedb/releases/tag/v0.43.0-beta.0).
+- **[OpenClaw PR #187880](https://github.com/openclaw/openclaw/pull/187880)** — Fixed Workboard dispatch when completed cards kept historical executions that held live owner slots. A maintainer reproduced the failure and verified the fix against the base before merging. The comparison covers the reproduced scheduling failure. [Maintainer comparison](https://github.com/openclaw/openclaw/pull/187880#issuecomment-6508868833).
+- **[Grid Dynamics Rosetta PR #320](https://github.com/griddynamics/rosetta/pull/320)** — Removed repeated scanning from a Git command guard and added review-requested regression cases. Upstream review independently compared behavior and scaling before approving the final change. The review establishes behavior for the matcher and tested inputs.
+- **[Super Productivity PR #11273](https://github.com/super-productivity/super-productivity/pull/11273)** — Fixed recurring tasks created through the local REST API with partial custom weekdays. The merged change includes focused regression coverage.
+<!-- evidence:end -->
 
-[Source-linked contribution record](writing/external-validation-upstream-review.md)
+[Contribution inventory](https://github.com/atomicdjt/AI-Project-Portfolio/blob/main/docs/professional-evidence/contributions.md) · [Upstream review notes](writing/external-validation-upstream-review.md)
+
+I also contributed reviewer input and a synthetic conformance fixture for [Verovo (formerly AgentMeasure)](https://github.com/roy-tong/Verovo/blob/main/design-rationale/DR-005-evidence-calibrated-consumption-claims.md).
 
 ## Featured projects
 
@@ -36,6 +38,7 @@ I build agent tooling and reviewable workflows, investigate software failures, a
 - [Trajectory Fidelity Bridge - Preserving coding-agent history](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#trajectory-fidelity-bridge)
 - [Validation Ledger - Tracing decisions to evidence](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#validation-ledger)
 - [CrewAI Stripe Recovery Fixture - Retrying safely after an ambiguous response](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#crewai-stripe-recovery-fixture)
+- [Verovo - What a provider count establishes](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#verovo)
 
 ## Working with me
 
