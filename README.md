@@ -38,7 +38,7 @@ I also contributed reviewer input and a synthetic conformance fixture for [Verov
 - [Trajectory Fidelity Bridge - Preserving coding-agent history](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#trajectory-fidelity-bridge)
 - [Validation Ledger - Tracing decisions to evidence](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#validation-ledger)
 - [CrewAI Stripe Recovery Fixture - Retrying safely after an ambiguous response](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#crewai-stripe-recovery-fixture)
-- [Verovo - What a provider count establishes](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#verovo)
+- [Verovo - What a provider count establishes](writing/agentmeasure-inference-boundary.md)
 
 ## Working with me
 
