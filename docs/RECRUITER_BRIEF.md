@@ -11,7 +11,7 @@
 
 David turns ambiguous operational and knowledge-work problems into structured, reviewable software. His portfolio combines applied AI workflow design, deterministic analysis, technical operations, local-first product architecture, testing, documentation, deployment evidence, and buyer or operator handoff. The work is strongly AI-assisted, while product direction, requirements, scope, verification expectations, and public claims are explicitly owned and reviewed by David.
 
-As checked November 5, 2026, his public record includes [authored contributions merged in Rosetta, Super Productivity, and OpenClaw](../writing/external-validation-upstream-review.md) and [named technical input and a synthetic fixture in AgentMeasure](../writing/agentmeasure-inference-boundary.md). The [current work index](CURRENT_WORK.md) covers maintained systems and ongoing local development.
+As checked December 25, 2026, 19 authored PRs were merged across six external repositories, including Home Assistant and LanceDB. See the [current inventory](https://github.com/atomicdjt/AI-Project-Portfolio/blob/main/docs/professional-evidence/contributions.md). His public record also includes [authored contributions merged in Rosetta, Super Productivity, and OpenClaw](../writing/external-validation-upstream-review.md) and [named technical input and a synthetic fixture in AgentMeasure](../writing/agentmeasure-inference-boundary.md). The [current work index](CURRENT_WORK.md) covers maintained systems and ongoing local development.
 
 ## Best-fit role families
 

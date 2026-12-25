@@ -10,8 +10,11 @@ I build agent tooling and reviewable workflows, investigate software failures, a
 
 ## Selected upstream contributions
 
+GitHub records show 19 authored PRs merged across six external repositories as of December 25, 2026. The [contribution inventory](https://github.com/atomicdjt/AI-Project-Portfolio/blob/main/docs/professional-evidence/contributions.md) separates merged work from open proposals and review-only contributions.
+
 <!-- evidence:start -->
 - **[LanceDB PR #4961](https://github.com/lancedb/lancedb/pull/4961)** — Added wheels for free-threaded CPython 3.15 alongside the standard stable-ABI build. A hosted dry run passed build, ABI, and metadata checks on four platform targets. The run skipped artifact upload and publication. The beta release notes separately credit the change. [Hosted wheel dry run](https://github.com/lancedb/lancedb/actions/runs/45604732052). [Beta release notes](https://github.com/lancedb/lancedb/releases/tag/v0.43.0-beta.0).
+- **[Home Assistant PR #55484](https://github.com/home-assistant/frontend/pull/55484)** — Fixed keyboard and accessible-name behavior in entity and device pickers. The PR documents NVDA and Chrome reproduction and focused picker regressions. A follow-up addressed integration names in device announcements. The follow-up verified Chromium live-region text and keyboard interaction. Screen-reader speech was not tested for that follow-up. [Merged device-announcement follow-up](https://github.com/home-assistant/frontend/pull/57204).
 - **[OpenClaw PR #187880](https://github.com/openclaw/openclaw/pull/187880)** — Fixed Workboard dispatch when completed cards kept historical executions that held live owner slots. A maintainer reproduced the failure and verified the fix against the base before merging. The comparison covers the reproduced scheduling failure. [Maintainer comparison](https://github.com/openclaw/openclaw/pull/187880#issuecomment-6508868833).
 - **[Grid Dynamics Rosetta PR #320](https://github.com/griddynamics/rosetta/pull/320)** — Removed repeated scanning from a Git command guard and added review-requested regression cases. Upstream review independently compared behavior and scaling before approving the final change. The review establishes behavior for the matcher and tested inputs.
 - **[Super Productivity PR #11273](https://github.com/super-productivity/super-productivity/pull/11273)** — Fixed recurring tasks created through the local REST API with partial custom weekdays. The merged change includes focused regression coverage.
@@ -35,6 +38,8 @@ I also contributed reviewer input and a synthetic conformance fixture for [Verov
 
 ## Engineering case studies
 
+- [Home Assistant - Making keyboard picker state understandable](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#home-assistant)
+- [The Silent Failure Problem - Testing semantic boundaries](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#silent-failure)
 - [LanceDB - Cross-platform wheel releases and ABI validation](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#lancedb)
 - [OpenClaw - Recovering scheduler capacity](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#openclaw)
 - [Trajectory Fidelity Bridge - Preserving coding-agent history](https://ai-project-portfolio-portfolio-hub.vercel.app/case-studies#trajectory-fidelity-bridge)
@@ -46,7 +51,7 @@ I also contributed reviewer input and a synthetic conformance fixture for [Verov
 
 Open to remote employment, technical contracts, and collaboration in applied AI, software reliability, and workflow implementation. I use AI tools for research, coding, tests, and drafting. I direct requirements and verification and take responsibility for published work.
 
-[Technical writing](writing/) | [ResearchOps Community article](https://medium.com/researchops-community/when-research-evidence-stops-surviving-product-decisions-183579089904) | [November 5 profile archive](PROFILE-2026-11-05.md)
+[The Silent Failure Problem](https://dev.to/atomicdjt/the-silent-failure-problem-why-passing-tests-is-not-proof-of-correctness-3jif) · [Technical writing](writing/) | [ResearchOps Community article](https://medium.com/researchops-community/when-research-evidence-stops-surviving-product-decisions-183579089904) | [November 5 profile archive](PROFILE-2026-11-05.md)
 
 <div align="center">
 
