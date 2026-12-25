@@ -13,6 +13,8 @@ David turns ambiguous operational and knowledge-work problems into structured, r
 
 As checked December 25, 2026, 19 authored PRs were merged across six external repositories, including Home Assistant and LanceDB. See the [current inventory](https://github.com/atomicdjt/AI-Project-Portfolio/blob/main/docs/professional-evidence/contributions.md). His public record also includes [authored contributions merged in Rosetta, Super Productivity, and OpenClaw](../writing/external-validation-upstream-review.md) and [named technical input and a synthetic fixture in AgentMeasure](../writing/agentmeasure-inference-boundary.md). The [current work index](CURRENT_WORK.md) covers maintained systems and ongoing local development.
 
+Research evidence includes [Project SYNAPSE](https://github.com/atomicdjt/project-synapse-research), an [Allen Neuropixels preprint](https://github.com/atomicdjt/allen-neuropixels-peer-history), and a [numerical audit](https://github.com/atomicdjt/dynamos-srmth-audit). The preprint and audit have not been independently peer reviewed. The [computational workbench](https://github.com/atomicdjt/autonomous-computational-discovery-lab) documents local model-based calculations and their limits.
+
 ## Best-fit role families
 
 - Applied AI Workflow Specialist
