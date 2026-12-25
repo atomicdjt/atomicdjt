@@ -1,5 +1,15 @@
 # Current work and evidence index
 
+## December 25, 2026 verification
+
+GitHub records show **19 authored PRs merged across six external repositories** — 10 Grid Dynamics Rosetta, 3 Super Productivity, 2 OpenWorldRPGUnreal, 2 Home Assistant, 1 OpenClaw and 1 LanceDB. The [public contribution inventory](https://github.com/atomicdjt/AI-Project-Portfolio/blob/main/docs/professional-evidence/contributions.md) separates open proposals, closed unmerged work and attributed collaboration. Own-repository merges are excluded.
+
+- **Accessibility:** [Home Assistant #55484](https://github.com/home-assistant/frontend/pull/55484) and [#57204](https://github.com/home-assistant/frontend/pull/57204) merged. The follow-up verified Chromium live-region text and keyboard behavior, with screen-reader speech outside that follow-up's testing scope.
+- **Open proposals:** [DataFusion #28233](https://github.com/apache/datafusion/pull/28233), [Dask #12742](https://github.com/dask/dask/pull/12742), [scikit-learn #35380](https://github.com/scikit-learn/scikit-learn/pull/35380), [Anthropic C# #336](https://github.com/anthropics/anthropic-sdk-csharp/pull/336) and [Claude Agent SDK Python #1720](https://github.com/anthropics/claude-agent-sdk-python/pull/1720) remain open. Test results and limitations are recorded in the individual PRs. Fork CI does not establish upstream acceptance.
+- **Technical writing:** [The Silent Failure Problem](../writing/the-silent-failure-problem.md) examines signed zero, SQL integer boundaries and sparse representations. The article is published on [Substack](https://davidturnerwrites.substack.com/p/the-silent-failure-problem-why-passing), [DEV](https://dev.to/atomicdjt/the-silent-failure-problem-why-passing-tests-is-not-proof-of-correctness-3jif) and [Medium](https://medium.com/@david-turner/the-silent-failure-problem-why-passing-tests-is-not-proof-of-correctness-6bda37e6c10e).
+
+The dated records below preserve their original historical scope.
+
 External merge record checked November 5, 2026; the dated October 23 work-in-review inventory below is retained as a **historical snapshot**, not as current PR status. Older project descriptions retain their repository-specific validation dates. This index connects David Turner's public software, accepted external contributions, technical writing, and current local development. Repository source and contribution records are authoritative for the linked claims. A public source repository, a released package, and a deployed demonstration describe different stages of delivery.
 
 ## Start here: external evidence and published work
