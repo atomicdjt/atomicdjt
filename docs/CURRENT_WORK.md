@@ -12,10 +12,19 @@ The dated records below preserve their original historical scope.
 
 External merge record checked November 5, 2026; the dated October 23 work-in-review inventory below is retained as a **historical snapshot**, not as current PR status. Older project descriptions retain their repository-specific validation dates. This index connects David Turner's public software, accepted external contributions, technical writing, and current local development. Repository source and contribution records are authoritative for the linked claims. A public source repository, a released package, and a deployed demonstration describe different stages of delivery.
 
+## Research and scientific computing
+
+- [Project SYNAPSE](https://github.com/atomicdjt/project-synapse-research) — Frozen synthetic foraging studies, results and audit tools. The agent retains engineered components and the findings concern simulation.
+- [Allen Neuropixels peer-history preprint](https://github.com/atomicdjt/allen-neuropixels-peer-history) — Manuscript, statistical audit and replay materials for an analysis of five selected animals. The preprint has not been peer reviewed or accepted by a journal.
+- [DYNAMOS / SRMTH numerical audit](https://github.com/atomicdjt/dynamos-srmth-audit) — Public technical note with a separate reconstruction and fixed-seed comparison. The original supplied snapshot is excluded and the note has not been independently peer reviewed.
+- [Autonomous Computational Discovery Lab](https://github.com/atomicdjt/autonomous-computational-discovery-lab) — Local computational workbench with provenance and replay bundles. Numerical checks do not establish experimental accuracy.
+
+The [professional evidence inventory](https://github.com/atomicdjt/AI-Project-Portfolio/blob/main/docs/professional-evidence/contributions.md) also records the SciPy, AnyIO and Claude Agent SDK issue reports. These are open reports.
+
 ## Start here: external evidence and published work
 
 1. **[16 externally merged authored pull requests](../writing/external-validation-upstream-review.md):** ten Rosetta, three Super Productivity, one OpenClaw, and two OpenWorldRPGUnreal. Rechecked November 5, 2026; own-repository merges are excluded.
-2. **[ResearchOps Community publication](https://medium.com/researchops-community/when-research-evidence-stops-surviving-product-decisions-183579089904?postPublishedType=approve-in-publication):** an article accepted and published on Medium on October 22, 2026.
+2. **[ResearchOps Community publication](https://medium.com/researchops-community/when-research-evidence-stops-surviving-product-decisions-183579089904?postPublishedType=approve-in-publication):** an article accepted and published on Medium on October 19, 2026.
 3. **[AgentMeasure contribution](../writing/agentmeasure-inference-boundary.md):** public attribution in DR-005 and an included synthetic conformance fixture.
 4. **[Trajectory Fidelity Bridge](https://github.com/atomicdjt/trajectory-fidelity-bridge):** an owned, published Python tool with explicit transformation and loss boundaries.
 5. **[Portfolio Hub](https://ai-project-portfolio-portfolio-hub.vercel.app/):** working applications, source links, and review paths.
@@ -32,7 +41,7 @@ External merge record checked November 5, 2026; the dated October 23 work-in-rev
 
 The examples below summarize significant publication and repository work in this UTC window. Each claim links to the relevant publisher, merged PR, or verification record.
 
-- **ResearchOps publication:** [When Research Evidence Stops Surviving Product Decisions](https://medium.com/researchops-community/when-research-evidence-stops-surviving-product-decisions-183579089904?postPublishedType=approve-in-publication) was accepted and published by the ResearchOps Community on Medium on October 22.
+- **ResearchOps publication:** [When Research Evidence Stops Surviving Product Decisions](https://medium.com/researchops-community/when-research-evidence-stops-surviving-product-decisions-183579089904?postPublishedType=approve-in-publication) was accepted and published by the ResearchOps Community on Medium on October 19.
 - **CrewAI reliability work:** profile-repository PRs [#40](https://github.com/atomicdjt/atomicdjt/pull/40), [#41](https://github.com/atomicdjt/atomicdjt/pull/41), and [#42](https://github.com/atomicdjt/atomicdjt/pull/42), plus recovery-fixture [#1](https://github.com/atomicdjt/crewai-stripe-recovery-fixture/pull/1) and [#2](https://github.com/atomicdjt/crewai-stripe-recovery-fixture/pull/2), add a CrewAI-version-pinned dispatch harness, fault-injected HTTP/SQLite tests, recovery ownership, and evidence safeguards. Fixture #1 reports 20/20 deterministic tests passing on its final head. The independent Patient Agent run cited in that PR was on an earlier pinned head. This work is not an upstream CrewAI patch, a live Stripe test, or an exactly-once guarantee.
 - **External repository acceptance:** [Rosetta #359](https://github.com/griddynamics/rosetta/pull/359) merged after maintainer review and is part of the pre-October-23 nine-PR Rosetta/super-productivity record, now superseded by the verified 16-external-merge record above. [OpenWorldRPG #252](https://github.com/TateParker/OpenWorldRPGUnreal/pull/252) and [#253](https://github.com/TateParker/OpenWorldRPGUnreal/pull/253) were separately merged in a collaborator's repository. #252 reports a UE 5.8.4 build and three focused tests; the PR records the remaining test limits.
 - **Other merged repository work:** [Validation Ledger #49](https://github.com/atomicdjt/validation-ledger/pull/49) resolved the production DOMPurify advisory set; [Trajectory Fidelity Bridge #46](https://github.com/atomicdjt/trajectory-fidelity-bridge/pull/46) removed an obsolete Ruff suppression; [QuoteForge #33](https://github.com/atomicdjt/quoteforge-local/pull/33) and [#37](https://github.com/atomicdjt/quoteforge-local/pull/37) addressed dependency and Node 22 type compatibility; [Cosmic Atlas #9](https://github.com/atomicdjt/cosmic-atlas-scientific/pull/9) added a source-backed reviewer guide. Profile and portfolio PRs #39–46 and #169–173 refreshed evidence, attribution, and reviewer navigation.
@@ -73,9 +82,9 @@ Supporting work includes GardenGrid, Mnemosyne, Amino Acid Research Workbench, H
 - [Trajectory Fidelity Bridge #44](https://github.com/atomicdjt/trajectory-fidelity-bridge/pull/44) — independent converter-review path; [#43](https://github.com/atomicdjt/trajectory-fidelity-bridge/pull/43) — test-only Claude tool-result null/error boundary coverage.
 - [WeaveStudio #67](https://github.com/atomicdjt/weavestudio/pull/67) — reviewer workflow docs; [#65](https://github.com/atomicdjt/weavestudio/pull/65) — workspace/deliverable safety changes; [#64](https://github.com/atomicdjt/weavestudio/pull/64) — approval-content attestations.
 - [QuoteForge Local #38](https://github.com/atomicdjt/quoteforge-local/pull/38) — purchase/delivery audit and buyer-prospect research; it does not report a completed real purchase or paid order.
-- [AI Project Portfolio #175](https://github.com/atomicdjt/AI-Project-Portfolio/pull/175) — adds the ResearchOps article to the portfolio writing section. It remains open because the required `validate` check failed in the production dependency audit, which reported advisories including DOMPurify; the documentation change is not merged.
+- [AI Project Portfolio #175](https://github.com/atomicdjt/AI-Project-Portfolio/pull/175) — added the ResearchOps article to the portfolio writing section. It subsequently merged on October 25, 2026.
 
-These are proposed branch changes, not accepted contributions or canonical releases. The separate [directory submissions](#attribution-corrections-and-pending-third-party-work) remain unmerged and are tracked above.
+These entries describe the historical review state. Several changes subsequently merged. The separate [directory submissions](#attribution-corrections-and-pending-third-party-work) remain unmerged and are tracked above.
 
 ## Current local development
 
@@ -84,12 +93,11 @@ These are ongoing local projects whose source has not been published to my GitHu
 | Work | Current scope |
 | --- | --- |
 | Aether Browser | An Electron desktop browser prototype exploring browsing, agent execution, permission boundaries, and workflow tools. |
-| Autonomous Computational Discovery Lab (ACDL) | A local scientific workbench for bounded materials and molecular calculations, job records, provenance, and replay bundles. Its declared models do not establish experimental accuracy or wet-lab confirmation. |
 | RMA Relay | A warranty and service-resolution prototype exploring how voice-agent claims can be checked against evidence before becoming recorded facts. Live service success is a separate validation step. |
 | Synchronizing-automata research note | A revised finite computational study with recorded results for 203 parameter values. It does not prove the general conjecture; no public preprint identifier is available at this check. |
 
 ## Writing and contribution boundaries
 
-The [profile writing directory](../writing/) is the canonical source for GitHub-hosted technical articles. [When Research Evidence Stops Surviving Product Decisions](https://medium.com/researchops-community/when-research-evidence-stops-surviving-product-decisions-183579089904?postPublishedType=approve-in-publication) was accepted and published in the ResearchOps Community on Medium on October 22, 2026; this index links to the publisher's canonical page rather than duplicating the article. Public forks retain upstream branding and serve contribution work; they are not presented as original systems. Private correspondence and editorial invitations are not used as public endorsements. Broader writing and research drafts remain separate from accepted publications.
+The [profile writing directory](../writing/) is the canonical source for GitHub-hosted technical articles. [When Research Evidence Stops Surviving Product Decisions](https://medium.com/researchops-community/when-research-evidence-stops-surviving-product-decisions-183579089904?postPublishedType=approve-in-publication) was accepted and published in the ResearchOps Community on Medium on October 19, 2026; this index links to the publisher's canonical page rather than duplicating the article. Public forks retain upstream branding and serve contribution work; they are not presented as original systems. Private correspondence and editorial invitations are not used as public endorsements. Broader writing and research drafts remain separate from accepted publications.
 
 This is an AI-assisted body of work. I direct requirements, scope, acceptance criteria, verification expectations, and public claims, and take responsibility for the material I publish.
